@@ -1,0 +1,16 @@
+{
+  "name": "mayhong1-plugins",
+  "owner": {
+    "name": "mayhong1"
+  },
+  "metadata": {
+    "description": "Plugins by mayhong1 for research work with Claude."
+  },
+  "plugins": [
+    {
+      "name": "gather-sources",
+      "description": "Finds new scholarly papers, trade-press pages and feed items that answer a research question and fill its named gaps, skipping what your notes already hold.",
+      "source": "./plugins/gather-sources"
+    }
+  ]
+}
