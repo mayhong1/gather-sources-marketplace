@@ -1,3 +1,5 @@
+> **This marketplace has moved to [mayhong1/skills](https://github.com/mayhong1/skills).** New versions are only released there. If you installed from here, run `/plugin marketplace remove mayhong1-plugins`, then `/plugin marketplace add mayhong1/skills`, and install the plugin again.
+
 # gather-sources
 
 A Claude plugin with one skill, `gather-sources`. Give it your research question, the gaps in what you know, and your existing notes. It searches for new sources (scholarly papers, old trade-press pages, feed items) that answer those gaps, skips what your notes already hold, and returns a list. Each source comes with a one-line reason and the gap it answers. It finds sources; it does not read them or write notes.
